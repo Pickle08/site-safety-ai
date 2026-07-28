@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Dataset (gede, orang lain re-download pakai script 01_download_dataset.py)
+dataset/
+
+# Training outputs & hasil inference (gede, re-generate dari training)
+outputs/
+scripts/runs/
+
+# Model weights (opsional exclude — kalau mau share weights, hapus baris ini)
+weights/
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
