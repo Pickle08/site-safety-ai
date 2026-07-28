@@ -33,18 +33,20 @@ mAP50-95 overall: 0.471 · mAP50 overall: 0.776
 
 ## Struktur Project
 
+```
 site-safety-ai/
 ├── scripts/
-│ ├── 01_download_dataset.py # Download dataset dari Roboflow
-│ ├── 02_train.py # Training YOLOv8
-│ ├── 03_evaluate.py # Evaluasi mAP per-class
-│ ├── 04_inference.py # Inference ke video/gambar
-│ ├── 05_alert_system.py # Alert berbasis streak-frame
-│ └── 06_tracking_alert.py # Alert dengan tracking per-individu (IoU-based)
-├── configs/ # Konfigurasi tambahan
-├── dataset/ # (gitignored) Dataset dari Roboflow
-├── weights/ # (gitignored) Model weights hasil training
-└── outputs/ # (gitignored) Hasil training & inference
+│   ├── 01_download_dataset.py   # Download dataset dari Roboflow
+│   ├── 02_train.py              # Training YOLOv8
+│   ├── 03_evaluate.py           # Evaluasi mAP per-class
+│   ├── 04_inference.py          # Inference ke video/gambar
+│   ├── 05_alert_system.py       # Alert berbasis streak-frame
+│   └── 06_tracking_alert.py     # Alert dengan tracking per-individu (IoU-based)
+├── configs/                     # Konfigurasi tambahan
+├── dataset/                     # (gitignored) Dataset dari Roboflow
+├── weights/                     # (gitignored) Model weights hasil training
+└── outputs/                     # (gitignored) Hasil training & inference
+```
 
 ## Setup
 
